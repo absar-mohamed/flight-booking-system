@@ -22,7 +22,7 @@ Secure REST API for searching flights and booking seats.
 ## Screenshots
 
 ### Swagger UI
-![Swagger UI](docs/swagger-ui.png)
+![Swagger UI](docs/Swagger-UI.png)
 
 ### Login and JWT token
 ![Login response](docs/login-token-response.png)
